@@ -7,4 +7,4 @@
 + Day 3:  
   + Have input system working for the user inputs. Start designing levels. Have most things styled properly.
 + Day 4: 
- + Levels should be designed and look nice, finish up with game logic. Make sure game is running properly.
+  + Levels should be designed and look nice, finish up with game logic. Make sure game is running properly.
