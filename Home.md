@@ -3,4 +3,4 @@
 * [MVPs](https://github.com/andrewc2695/hit-the-target/wiki/MVPs)
 * [Wireframes](https://github.com/andrewc2695/hit-the-target/wiki/Wireframe)
 * [Technologies](https://github.com/andrewc2695/hit-the-target/wiki/Technologies-and-Architecture)
-* [timeline](
+* [timeline](https://github.com/andrewc2695/hit-the-target/wiki/Timeline)
